@@ -1,0 +1,14 @@
+projetos/
+EXPORTADOS/
+backup/
+beats/
+clipes/
+fontes/
+modelos/
+_atualizacao/
+__pycache__/
+config.json
+erros.log
+*.mp4
+*.wav
+*.flac
